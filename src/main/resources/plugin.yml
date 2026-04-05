@@ -1,0 +1,35 @@
+name: PlayerStats
+version: ${project.version}
+main: dev.ivan3310.playerstats.PlayerStatsPlugin
+api-version: '1.21'
+author: Ivan3310
+description: Tracks online time (hours), mobs killed, blocks placed and broken.
+
+commands:
+  stats:
+    description: Show your (or another player's) statistics
+    usage: /stats [player]
+    permission: playerstats.stats
+    aliases: [playerstats, ps]
+  statsreset:
+    description: Reset statistics for a player
+    usage: /statsreset <player>
+    permission: playerstats.reset
+  statstop:
+    description: Show top-10 leaderboard
+    usage: /statstop <online|mobs|placed|broken>
+    permission: playerstats.top
+
+permissions:
+  playerstats.stats:
+    description: View player statistics
+    default: true
+  playerstats.reset:
+    description: Reset player statistics
+    default: op
+  playerstats.top:
+    description: View top leaderboards
+    default: true
+  playerstats.bypass:
+    description: Stats are not tracked for this player
+    default: false

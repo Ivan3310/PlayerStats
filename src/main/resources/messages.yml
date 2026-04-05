@@ -1,0 +1,22 @@
+# PlayerStats Messages
+# Use & for color codes, {placeholders} are replaced at runtime.
+
+stats-header: '&7---- &aStats of &e{player} &7----'
+stats-online:  '&7Online time:    &b{hours}h {minutes}m {seconds}s'
+stats-mobs:    '&7Mobs killed:    &c{mobs}'
+stats-placed:  '&7Blocks placed:  &2{placed}'
+stats-broken:  '&7Blocks broken:  &6{broken}'
+
+no-permission:     '&cYou do not have permission to do that.'
+player-not-found:  '&cPlayer &e{player} &cnot found.'
+stats-reset:       '&aStats of &e{player} &ahave been reset.'
+
+top-header:        '&7---- &aTop &e{size} &aby &6{category} &7----'
+top-entry:         '&7{rank}. &e{player} &7- &b{value}'
+
+top-category-online:  'Online Time'
+top-category-mobs:    'Mobs Killed'
+top-category-placed:  'Blocks Placed'
+top-category-broken:  'Blocks Broken'
+
+top-usage: '&cUsage: /statstop <online|mobs|placed|broken>'

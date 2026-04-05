@@ -1,0 +1,14 @@
+# PlayerStats Configuration
+
+# How often (in seconds) to auto-save stats to disk
+# Default: 300 (5 minutes)
+auto-save-interval: 300
+
+# Message prefix shown in chat
+prefix: '&8[&aPlayerStats&8] '
+
+# Whether to track stats for players with playerstats.bypass permission
+track-bypassed-players: false
+
+# Number of entries to show in /statstop
+top-size: 10
